@@ -4,6 +4,14 @@ I’m a B.Tech student at Srinivas University looking for an AI/ML internship. I
 
 [LinkedIn](https://www.linkedin.com/in/rohanm05/) · [ML Lab experiments](https://github.com/rohan-engineer/DevVault/blob/main/ml-lab/README.md)
 
+## SearchLab · When should search ask for clarification?
+
+If someone types `schedule backup`, should a search tool suggest `schedule report`? I built a 48-query stress test and an interactive report to explore that decision.
+
+On this synthetic benchmark, a minimum match score and a required lead over the second choice cut false suggestions from **12 to 2**. The tradeoff was **10 extra requests for clarification** among 36 answerable queries. The report lets you change both thresholds and inspect every decision.
+
+[Results and interactive report instructions](https://github.com/rohan-engineer/DevVault/tree/main/ml-lab#when-should-search-ask-for-clarification) · [Python benchmark](https://github.com/rohan-engineer/DevVault/blob/main/ml-lab/search_stress.py) · [Regression tests](https://github.com/rohan-engineer/DevVault/blob/main/ml-lab/test_search_stress.py)
+
 ## ChurnIQ · Which 200 accounts should a team review?
 
 I built a telecom churn application with TensorFlow and Flask, then tested a separate logistic regression baseline on 2,043 held-out accounts. **161 of the 200 highest-ranked customers churned.** Across 500 bootstrap samples, the approximate 95% interval for precision was 75–86% with the fitted model held fixed. Measuring how many customers a call would retain requires an outreach experiment.
