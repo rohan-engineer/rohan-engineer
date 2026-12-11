@@ -1,34 +1,60 @@
-# Rohan M · AI & Machine Learning
+<div align="center">
 
-I’m a B.Tech student at Srinivas University looking for an AI/ML internship. I build Python applications and test how their predictions hold up when inputs shift, users make typos or a team has time to review only a small share of its data.
+![Rohan M AI & ML Builder Banner](assets/profile_banner.png)
 
-[LinkedIn](https://www.linkedin.com/in/rohanm05/) · [ML Lab experiments](https://github.com/rohan-engineer/DevVault/blob/main/ml-lab/README.md)
+**B.Tech AI & ML Student @ Srinivas University · Seeking AI/ML & Evaluation Engineering Internships**
 
-## SearchLab · When should search ask for clarification?
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-rohanm05-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/rohanm05/)
+[![Email](https://img.shields.io/badge/Email-rohantheking85%40gmail.com-EA4335?style=flat&logo=gmail)](mailto:rohantheking85@gmail.com)
 
-If someone types `schedule backup`, should a search tool suggest `schedule report`? I built a 48-query stress test and an interactive report to explore that decision.
+</div>
 
-On this synthetic benchmark, a minimum match score and a required lead over the second choice cut false suggestions from **12 to 2**. The tradeoff was **10 extra requests for clarification** among 36 answerable queries. The report lets you change both thresholds and inspect every decision.
+---
 
-[Results and interactive report instructions](https://github.com/rohan-engineer/DevVault/tree/main/ml-lab#when-should-search-ask-for-clarification) · [Python benchmark](https://github.com/rohan-engineer/DevVault/blob/main/ml-lab/search_stress.py) · [Regression tests](https://github.com/rohan-engineer/DevVault/blob/main/ml-lab/test_search_stress.py)
+I build **Python AI/ML systems and evaluation harnesses** focused on a practical question: **when do models, retrieval pipelines, and heuristics break under distribution shift, typos, and unanswerable inputs?**
 
-## ChurnIQ · Which 200 accounts should a team review?
+## Flagship Projects
 
-I built a telecom churn application with TensorFlow and Flask, then tested a separate logistic regression baseline on 2,043 held-out accounts. **161 of the 200 highest-ranked customers churned.** Across 500 bootstrap samples, the approximate 95% interval for precision was 75–86% with the fitted model held fixed. Measuring how many customers a call would retain requires an outreach experiment.
+| Project | Core Problem Solved | Verified Result | Stack |
+| :--- | :--- | :--- | :--- |
+| **[RAG-Eval-Bench](https://github.com/rohan-engineer/rag-eval-bench)** | Benchmarking retrieval + abstention on clean, typo, distractor & unanswerable queries | Cuts trap hallucinations **100.0% → 6.2%**; **0.968 Abstention F1**; **98.4% Strict E2E** | Python, BM25/RRF, Streamlit, Pytest |
+| **[ShiftGuard-CV](https://github.com/rohan-engineer/shiftguard-cv)** | Vision corruption stress lab (shift, blur, cutout, noise, contrast) | Hardened models lift mean perturbed accuracy **66.8% → 92.1%**; 1px shift **40.9% → 96.9%** | Python, Scikit-learn, SciPy, Streamlit |
+| **[ChurnIQ](https://github.com/rohan-engineer/churniq)** | Telecom churn prediction + 2,043-account calibration & capacity audit | **161/200 (80.5%)** top-risk capture (95% bootstrap 75–86%); **0.842 ROC-AUC**; caught **-11.24 pp** band gap | TensorFlow, Scikit-learn, Flask, Pytest |
+| **[Visual Algorithm Lab](https://github.com/rohan-engineer/visual-algorithm-lab)** | Reproducible benchmarks for image quantization & multi-line transit routing | K-Means **28.17 dB** PSNR at `k=16`; Transfer-aware routing cuts transfers **3 → 1**; A* prunes **-18%** states | Python, NumPy, Matplotlib, Streamlit |
+| **[DevVault + ML Lab](https://github.com/rohan-engineer/DevVault)** | Flask + MongoDB project API & 5 failure-mode micro-benchmarks | **21/21** API tests passing; InkShift **40.9% → 91.3%**; SearchLab false hits **12 → 2** | Python, Flask, MongoDB, Scikit-learn |
+| **[Contact Management](https://github.com/rohan-engineer/Contact-management-system)** | Strict 3NF relational schema + account-scoped duplicate review | **7 normalized tables**, 10 analytical SQL queries, **5/5** duplicate regression tests | SQL, SQLite, Python, Node.js |
 
-[Application](https://github.com/rohan-engineer/churniq) · [Model audit](https://github.com/rohan-engineer/churniq/blob/main/MODEL_AUDIT.md) · [Decision lab](https://github.com/rohan-engineer/churniq/blob/main/decision_lab.py)
+---
 
-## Five experiments in ML Lab
+## Featured Visual Highlights
 
-| Experiment | What I found |
-| --- | --- |
-| [InkShift](https://github.com/rohan-engineer/DevVault/blob/main/ml-lab/inkshift.py) · Computer vision | Training on shifted digits raised accuracy on right-shifted images from 40.89% to 91.33%. Centered accuracy fell 3.11 percentage points. |
-| [SearchLab](https://github.com/rohan-engineer/DevVault/blob/main/ml-lab/search_lab.py) · Retrieval | Character trigrams ranked the intended command first for all eight hand-written typos in a small catalog. Whole-word matching missed all eight. |
-| [PulseWatch](https://github.com/rohan-engineer/DevVault/blob/main/ml-lab/pulsewatch.py) · Anomaly detection | An hourly baseline caught 18 of 20 simulated traffic spikes, up from 5. False alerts rose from 3 to 8. |
-| [Dispatch](https://github.com/rohan-engineer/DevVault/blob/main/ml-lab/dispatch.py) · Adaptive decisions | Across 30 simulations with an abrupt change in rewards, discounting older observations reduced mean regret by about 30% versus standard Thompson sampling. |
-| [QueueLab](https://github.com/rohan-engineer/DevVault/blob/main/ml-lab/queue_lab.py) · Scheduling | Across 500 simulated jobs, prioritizing shorter jobs cut mean wait from 56.2 to 22 time units. The longest wait rose from 115 to 1,637. |
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <b>RAG-Eval-Bench · Abstention vs Hallucinations</b><br/>
+      <img src="https://raw.githubusercontent.com/rohan-engineer/rag-eval-bench/main/assets/retriever_comparison.png" alt="RAG-Eval-Bench Comparison"/>
+    </td>
+    <td width="50%" align="center">
+      <b>ShiftGuard-CV · 7-Corruption Accuracy Matrix</b><br/>
+      <img src="https://raw.githubusercontent.com/rohan-engineer/shiftguard-cv/main/assets/robustness_heatmap.png" alt="ShiftGuard-CV Heatmap"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <b>ChurnIQ · 5-Band Calibration Audit</b><br/>
+      <img src="https://raw.githubusercontent.com/rohan-engineer/churniq/main/reports/audit_calibration_chart.png" alt="ChurnIQ Calibration"/>
+    </td>
+    <td width="50%" align="center">
+      <b>Visual Algorithm Lab · Image Quantization</b><br/>
+      <img src="https://raw.githubusercontent.com/rohan-engineer/visual-algorithm-lab/main/assets/quantization_comparison.png" alt="Visual Algorithm Lab"/>
+    </td>
+  </tr>
+</table>
 
-## Backend and data quality
+---
 
-- **[DevVault](https://github.com/rohan-engineer/DevVault)** pairs a Flask API with MongoDB. Its [issue router](https://github.com/rohan-engineer/DevVault/blob/main/issue_router.py) sends ambiguous requests to human review.
-- **[Contact Management](https://github.com/rohan-engineer/Contact-management-system)** uses SQLite to flag likely duplicates within each account. [Five regression tests](https://github.com/rohan-engineer/Contact-management-system/blob/main/test_duplicate_review.py) cover account boundaries, shared numbers, short inputs, read-only access and ranking.
+## Core Engineering Toolkit
+
+- **ML & Evaluation:** Python, TensorFlow/Keras, Scikit-learn, NumPy, Pandas, Calibration & Bootstrap Audits, Hybrid RRF Retrieval
+- **Backend & Data:** Flask, REST APIs, MongoDB, SQLite / SQL (3NF), Pytest, GitHub Actions CI
+- **Visualization & Demos:** Streamlit, Matplotlib, Pillow, Chart.js
